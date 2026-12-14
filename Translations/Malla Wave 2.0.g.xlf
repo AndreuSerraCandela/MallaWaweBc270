@@ -2583,6 +2583,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Emplazamientos proveedores - Field Fecha firma contrato Des - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2931200591 - Field 2576344976 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha inicio contrato</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Emplazamientos proveedores - Field Fecha inicio contrato - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2931200591 - Field 4175767302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Fecha instalación</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -2962,6 +2967,11 @@
           <source>Fecha firma contrato Des</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Emplazamientos proveedores new - Field Fecha firma contrato Des - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4013150579 - Field 2576344976 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha inicio contrato</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Emplazamientos proveedores new - Field Fecha inicio contrato - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 4013150579 - Field 4175767302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Fecha instalación</source>
@@ -16957,11 +16967,6 @@
           <source>Empresa</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension Acc. Schedule LineKuara - Field Company - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="TableExtension 2477701740 - Field 3831262119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1018831744">
-          <source>Dimension 5 Filter</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Acc. Schedule LineKuara - Field Dimension 5 Filter - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 2477701740 - Field 3861577153 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1018831744">
           <source>Dimension 5 Totaling</source>

@@ -152,6 +152,10 @@ table 7001107 "Emplazamientos proveedores"
                 Vendor.MODIFY;
             END;
         }
+        field(74; "Fecha inicio contrato"; Date)
+        {
+            Caption = 'Fecha inicio contrato';
+        }
         field(75; "Fecha firma contrato"; Date) { }
         field(76; "Fecha vto. contrato"; Date) { }
         field(77; "Duración"; Code[20]) {; DateFormula = true; }
@@ -526,6 +530,10 @@ table 7010457 "Emplazamientos proveedores new"
                 Vendor."Preferred Bank Account Code" := VandorB.Code;
                 Vendor.MODIFY;
             END;
+        }
+        field(74; "Fecha inicio contrato"; Date)
+        {
+            Caption = 'Fecha inicio contrato';
         }
         field(75; "Fecha firma contrato"; Date) { }
         field(76; "Fecha vto. contrato"; Date) { }

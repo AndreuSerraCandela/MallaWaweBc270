@@ -12,11 +12,7 @@ tableextension 80160 "Acc. Schedule LineKuara" extends "Acc. Schedule Line"
             if ("Totaling Type" = CONST(Customer)) "Customer Posting Group"."Code";
         }
         field(50001; "Filtro Eliminaciones"; Boolean) { FieldClass = FlowFilter; }
-        field(50002; "Dimension 5 Filter"; CODE[20])
-        {
-            FieldClass = FlowFilter;
-            CaptionClass = GetCaptionClass(9);
-        }
+        // BC29: "Dimension 5 Filter" ya existe en Acc. Schedule Line (Base Application).
         field(50003; "Dimension 5 Totaling"; TEXT[80])
         {
             CaptionClass = GetCaptionClass(10);
